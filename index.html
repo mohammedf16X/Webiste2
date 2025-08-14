@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D7ME - سيرفر دحمي الرسمي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>D7ME</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active" data-translate="home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#hacks" class="nav-link" data-translate="hacks">الهاكات</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="settings-btn" id="settings-btn">
+                <i class="fas fa-cog"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Modal -->
+    <div class="settings-modal" id="settings-modal">
+        <div class="settings-content">
+            <div class="settings-header">
+                <h3 data-translate="settings">الإعدادات</h3>
+                <span class="close-settings" id="close-settings">&times;</span>
+            </div>
+            <div class="settings-body">
+                <div class="setting-item">
+                    <label data-translate="theme">الثيم:</label>
+                    <select id="theme-selector">
+                        <option value="dark" data-translate="dark">داكن</option>
+                        <option value="light" data-translate="light">فاتح</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label data-translate="language">اللغة:</label>
+                    <select id="language-selector">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-container">
+            <div class="welcome-text" data-aos="fade-up">
+                <h1 class="main-title" data-translate="welcome">أهلاً بكم في سيرفر دحمي الرسمي</h1>
+            </div>
+            
+            <div class="warning-box" data-aos="fade-up" data-aos-delay="200">
+                <div class="warning-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <p class="warning-text" data-translate="warning">إذا في مشكلة في الموقع افتح تكت في سيرفر الديسكورد</p>
+            </div>
+
+            <div class="discord-link" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://discord.gg/azc" target="_blank" class="discord-btn hvr-pulse">
+                    <i class="fab fa-discord"></i>
+                    <span data-translate="discord">انضم للديسكورد</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hacks Section -->
+    <section id="hacks" class="hacks-section" style="display: none;">
+        <div class="hacks-container">
+            <h2 class="section-title" data-translate="hacks-title">الهاكات</h2>
+            
+            <div class="hacks-grid">
+                <div class="hack-card android-hacks" data-aos="zoom-in">
+                    <div class="hack-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3 data-translate="android-hacks">هاكات الأندرويد</h3>
+                    <p class="hack-description" data-translate="android-desc">أحدث هاكات الأندرويد</p>
+                </div>
+            </div>
+
+            <!-- Delta Hack Modal -->
+            <div class="hack-modal" id="delta-modal">
+                <div class="hack-modal-content">
+                    <div class="hack-header">
+                        <div class="hack-badge">
+                            <i class="fas fa-star"></i>
+                            <span data-translate="latest">أحدث إصدار</span>
+                        </div>
+                        <span class="close-hack" id="close-delta">&times;</span>
+                    </div>
+                    <div class="hack-body">
+                        <h3 data-translate="delta-hack">هاك دلتا</h3>
+                        <p data-translate="delta-desc">أحدث إصدار من هاك دلتا للأندرويد</p>
+                    </div>
+                    <div class="hack-footer">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p data-translate="copyright">جميع الحقوق محفوظة ل <span class="brand-name">دحمي</span></p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mo-js@latest/build/mo.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/velocity/2.0.6/velocity.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://unpkg.com/@barba/core"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
